@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #050814;
+    color: #f1f5f9;
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background:
+      radial-gradient(circle at 18% 12%, rgba(59, 130, 246, 0.1), transparent 42%),
+      radial-gradient(circle at 82% 24%, rgba(34, 211, 238, 0.08), transparent 38%),
+      radial-gradient(circle at 50% 85%, rgba(139, 92, 246, 0.07), transparent 45%),
+      #050814;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid #22d3ee;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .lab-glass {
+    background: rgba(10, 16, 36, 0.72);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+  }
+
+  .lab-card {
+    background: linear-gradient(180deg, rgba(16, 24, 54, 0.78) 0%, rgba(10, 16, 36, 0.9) 100%);
+    border: 1px solid rgba(148, 163, 184, 0.15);
+  }
+
+  .lab-grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}
