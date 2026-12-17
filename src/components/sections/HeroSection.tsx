@@ -39,9 +39,9 @@ export function HeroSection({ sceneSlot }: HeroSectionProps) {
 
           <div className="space-y-3">
             <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
-              {PROFILE.name}
+              {PROFILE.heroGreeting}
             </h1>
-            <p className="text-sm font-medium tracking-wide text-cyan-300 sm:text-base">
+            <p className="text-base font-semibold tracking-wide text-cyan-300 sm:text-lg">
               {PROFILE.title}
             </p>
             <p className="max-w-2xl text-lg font-medium text-slate-100 sm:text-xl">

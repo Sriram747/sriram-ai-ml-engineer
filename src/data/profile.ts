@@ -2,6 +2,7 @@ export type FeatureStatus = 'Implemented' | 'Research experiment' | 'Proposed';
 
 export interface ProfileData {
   name: string;
+  heroGreeting: string;
   title: string;
   heroSubtitle: string;
   coreMessage: string;
@@ -23,11 +24,13 @@ export interface ProfileData {
 
 export const PROFILE: ProfileData = {
   name: 'Sriram S',
-  title: 'AI / ML Engineer | Generative AI | Machine Learning | Deep Learning | NLP',
-  heroSubtitle: 'Building intelligent systems through AI, machine learning and generative AI',
+  heroGreeting: "Hello, I'm Sriram S.",
+  title: 'Aspiring AI/ML Engineer',
+  heroSubtitle:
+    'Passionate about building intelligent systems with Machine Learning, Generative AI, and Agentic AI.',
   coreMessage: 'I build intelligent systems that solve real-world problems.',
   summary:
-    'MSc AI and ML student building applications with machine learning, deep learning, multilingual NLP and generative AI.',
+    'Turning innovative ideas into practical AI-powered solutions through experimentation, research, and development.',
   location: 'Vellore, Tamil Nadu, India (available for on-site work in Chennai)',
   email: 'sriramsofficial1672@gmail.com',
   linkedinUrl: 'https://linkedin.com/in/sri-ram-s-a21a20264',
